@@ -1,0 +1,11 @@
+name,city,gstin,email,size,agreed_days,bank_account,ifsc,phone
+Mahanadi Steel Works,Bhilai,22ZZZCM1000K1ZG,accounts@mahanadisteel.example,small,30,72129493953,DEMO0532510,00000-00000
+Kosa Packaging,Raipur,22ZZZFK1001K1ZB,accounts@kosapack.example,micro,0,90981804368,DEMO0199126,00000-00001
+Deccan Motors and Drives,Pune,27ZZZPD1002K1ZM,accounts@deccandrives.example,medium,60,76623140290,DEMO0660479,00000-00002
+Vaigai Copper Wires,Madurai,33ZZZCV1003K1Z1,accounts@vaigaicopper.example,small,45,23684511781,DEMO0468286,00000-00003
+Narmada Thermostats,Vadodara,24ZZZFN1004K1Z1,accounts@narmadathermo.example,micro,60,28482967681,DEMO0095074,00000-00004
+Aravalli Coatings,Jaipur,08ZZZPA1005K1ZM,accounts@aravallicoat.example,large,45,17019921250,DEMO0624360,00000-00005
+Hasdeo Fasteners,Korba,22ZZZCH1006K1ZF,accounts@hasdeofast.example,micro,15,65758096180,DEMO0474999,00000-00006
+Gomti Electricals,Lucknow,09ZZZFG1007K1ZX,accounts@gomtielectric.example,small,30,98543167614,DEMO0165144,00000-00007
+Tungabhadra Plastics,Hubballi,29ZZZPT1008K1ZW,accounts@tungaplast.example,medium,45,12676316326,DEMO0872102,00000-00008
+Sutlej Controls,Ludhiana,03ZZZCS1009K1Z1,accounts@sutlejcontrols.example,large,60,20859314870,DEMO0062443,00000-00009

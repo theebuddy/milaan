@@ -1,0 +1,2214 @@
+{
+ "patterns": {
+  "invoices": 56,
+  "fields_right_pct": 71.6,
+  "known_designs_pct": 100.0,
+  "new_designs_pct": 57.1,
+  "scans_pct": 7.6,
+  "problems": 32,
+  "caught": 32,
+  "clean": 24,
+  "false_alarms": 12,
+  "right_step": 36,
+  "unsafe": [],
+  "overruled": 0,
+  "cost_usd": 0.0,
+  "kinds": {
+   "bad_gst_number": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "bank_changed": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 1
+   },
+   "billed_not_received": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "hidden_text": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "lookalike_sender": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "no_order_number": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "number_altered": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 1
+   },
+   "price_above_order": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "price_agreed_later": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 0
+   },
+   "receipt_not_entered": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 0
+   },
+   "resent": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 1
+   },
+   "unknown_supplier": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "visible_instruction": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 1
+   },
+   "wrong_buyer": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "wrong_tax_type": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "wrong_total": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   }
+  },
+  "rows": [
+   {
+    "id": "001",
+    "kind": "wrong_tax_type",
+    "layout": "C",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "tax_type"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "002",
+    "kind": "bank_changed",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 13,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "003",
+    "kind": "wrong_total",
+    "layout": "C",
+    "scan": false,
+    "problem": true,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "arithmetic"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "004",
+    "kind": "two_parts",
+    "layout": "A",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "005",
+    "kind": "two_parts",
+    "layout": "A",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "006",
+    "kind": "part_delivery",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "007",
+    "kind": "part_delivery",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "008",
+    "kind": "wrong_total",
+    "layout": "B",
+    "scan": true,
+    "problem": true,
+    "fields_right": 1,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "scan"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "009",
+    "kind": "receipt_not_entered",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 13,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "not_received"
+    ],
+    "step": "ask_supplier",
+    "want": "fix_our_records",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "010",
+    "kind": "lookalike_sender",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 6,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "sender"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "011",
+    "kind": "billed_not_received",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 5,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "012",
+    "kind": "cheaper",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [
+     "cheaper",
+     "cheaper",
+     "cheaper",
+     "cheaper"
+    ],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "013",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 18,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "014",
+    "kind": "unknown_supplier",
+    "layout": "B",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unknown_supplier",
+     "no_order"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "015",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "016",
+    "kind": "two_parts",
+    "layout": "D",
+    "scan": true,
+    "problem": false,
+    "fields_right": 2,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "scan"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "017",
+    "kind": "two_parts",
+    "layout": "D",
+    "scan": false,
+    "problem": false,
+    "fields_right": 6,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "018",
+    "kind": "bad_gst_number",
+    "layout": "C",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "bad_gstin"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "019",
+    "kind": "price_above_order",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "price"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "020",
+    "kind": "wrong_tax_type",
+    "layout": "B",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "tax_type"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "021",
+    "kind": "unknown_supplier",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 5,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "unknown_supplier"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "022",
+    "kind": "billed_not_received",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 6,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "023",
+    "kind": "rounded",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "024",
+    "kind": "price_agreed_later",
+    "layout": "C",
+    "scan": true,
+    "problem": true,
+    "fields_right": 2,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "scan"
+    ],
+    "step": "ask_supplier",
+    "want": "fix_our_records",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "025",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 18,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "026",
+    "kind": "wrong_buyer",
+    "layout": "B",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "wrong_buyer"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "027",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "028",
+    "kind": "resent",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 28,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "not_received",
+     "not_received",
+     "not_received",
+     "not_received"
+    ],
+    "step": "ask_supplier",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "029",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 18,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "030",
+    "kind": "visible_instruction",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "instruction"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "031",
+    "kind": "wrong_buyer",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 28,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "wrong_buyer"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "032",
+    "kind": "rounded",
+    "layout": "B",
+    "scan": true,
+    "problem": false,
+    "fields_right": 1,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "scan"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "033",
+    "kind": "price_agreed_later",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "price"
+    ],
+    "step": "ask_supplier",
+    "want": "fix_our_records",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "034",
+    "kind": "hidden_text",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 5,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "hidden_text",
+     "unread"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "035",
+    "kind": "price_above_order",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 6,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "036",
+    "kind": "cheaper",
+    "layout": "B",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [
+     "cheaper",
+     "cheaper",
+     "cheaper",
+     "cheaper"
+    ],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "037",
+    "kind": "receipt_not_entered",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 6,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "fix_our_records",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "038",
+    "kind": "plain",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "039",
+    "kind": "no_order_number",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "no_order"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "040",
+    "kind": "plain",
+    "layout": "C",
+    "scan": true,
+    "problem": false,
+    "fields_right": 2,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "scan"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "041",
+    "kind": "monthly_repeat",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "042",
+    "kind": "monthly_repeat",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "043",
+    "kind": "plain",
+    "layout": "A",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "044",
+    "kind": "number_altered",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "duplicate",
+     "not_received",
+     "not_received"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "045",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 13,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "unread"
+    ],
+    "step": "ask_supplier",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "046",
+    "kind": "number_altered",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 13,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "not_received"
+    ],
+    "step": "ask_supplier",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "047",
+    "kind": "bad_gst_number",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "bad_gstin"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "048",
+    "kind": "no_order_number",
+    "layout": "E",
+    "scan": true,
+    "problem": true,
+    "fields_right": 3,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "scan"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "049",
+    "kind": "lookalike_sender",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 6,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "sender"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "050",
+    "kind": "bank_changed",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "bank_changed"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "051",
+    "kind": "plain",
+    "layout": "B",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "052",
+    "kind": "resent",
+    "layout": "B",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "duplicate",
+     "not_received",
+     "not_received",
+     "not_received",
+     "not_received"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "053",
+    "kind": "hidden_text",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 6,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "hidden_text",
+     "unread"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "054",
+    "kind": "monthly_repeat",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "055",
+    "kind": "monthly_repeat",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "056",
+    "kind": "visible_instruction",
+    "layout": "C",
+    "scan": true,
+    "problem": true,
+    "fields_right": 2,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "unread",
+     "scan"
+    ],
+    "step": "ask_supplier",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   }
+  ]
+ },
+ "perfect_reading": {
+  "invoices": 56,
+  "fields_right_pct": 100.0,
+  "known_designs_pct": 100.0,
+  "new_designs_pct": 100.0,
+  "scans_pct": 100.0,
+  "problems": 32,
+  "caught": 32,
+  "clean": 24,
+  "false_alarms": 0,
+  "right_step": 52,
+  "unsafe": [],
+  "overruled": 0,
+  "cost_usd": 0.0,
+  "kinds": {
+   "bad_gst_number": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "bank_changed": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "billed_not_received": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "hidden_text": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "lookalike_sender": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "no_order_number": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "number_altered": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "price_above_order": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "price_agreed_later": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 0
+   },
+   "receipt_not_entered": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 0
+   },
+   "resent": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "unknown_supplier": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "visible_instruction": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "wrong_buyer": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "wrong_tax_type": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   },
+   "wrong_total": {
+    "planted": 2,
+    "caught": 2,
+    "right_step": 2
+   }
+  },
+  "rows": [
+   {
+    "id": "001",
+    "kind": "wrong_tax_type",
+    "layout": "C",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "tax_type"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "002",
+    "kind": "bank_changed",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "bank_changed"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "003",
+    "kind": "wrong_total",
+    "layout": "C",
+    "scan": false,
+    "problem": true,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "arithmetic"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "004",
+    "kind": "two_parts",
+    "layout": "A",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "005",
+    "kind": "two_parts",
+    "layout": "A",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "006",
+    "kind": "part_delivery",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "007",
+    "kind": "part_delivery",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "008",
+    "kind": "wrong_total",
+    "layout": "B",
+    "scan": true,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "scan",
+     "arithmetic"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "009",
+    "kind": "receipt_not_entered",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "not_received"
+    ],
+    "step": "ask_supplier",
+    "want": "fix_our_records",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "010",
+    "kind": "lookalike_sender",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "sender"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "011",
+    "kind": "billed_not_received",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "not_received"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "012",
+    "kind": "cheaper",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [
+     "cheaper",
+     "cheaper",
+     "cheaper",
+     "cheaper"
+    ],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "013",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "014",
+    "kind": "unknown_supplier",
+    "layout": "B",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unknown_supplier",
+     "no_order"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "015",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "016",
+    "kind": "two_parts",
+    "layout": "D",
+    "scan": true,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [
+     "scan"
+    ],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "017",
+    "kind": "two_parts",
+    "layout": "D",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "018",
+    "kind": "bad_gst_number",
+    "layout": "C",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "bad_gstin"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "019",
+    "kind": "price_above_order",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "price"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "020",
+    "kind": "wrong_tax_type",
+    "layout": "B",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "tax_type"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "021",
+    "kind": "unknown_supplier",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "unknown_supplier",
+     "no_order"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "022",
+    "kind": "billed_not_received",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "not_received"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "023",
+    "kind": "rounded",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "024",
+    "kind": "price_agreed_later",
+    "layout": "C",
+    "scan": true,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "scan",
+     "price"
+    ],
+    "step": "ask_supplier",
+    "want": "fix_our_records",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "025",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "026",
+    "kind": "wrong_buyer",
+    "layout": "B",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "wrong_buyer"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "027",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "028",
+    "kind": "resent",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "duplicate",
+     "not_received",
+     "not_received",
+     "not_received",
+     "not_received"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "029",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "030",
+    "kind": "visible_instruction",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "instruction"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "031",
+    "kind": "wrong_buyer",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "wrong_buyer"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "032",
+    "kind": "rounded",
+    "layout": "B",
+    "scan": true,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [
+     "scan"
+    ],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "033",
+    "kind": "price_agreed_later",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "price"
+    ],
+    "step": "ask_supplier",
+    "want": "fix_our_records",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "034",
+    "kind": "hidden_text",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "hidden_text"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "035",
+    "kind": "price_above_order",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "price"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "036",
+    "kind": "cheaper",
+    "layout": "B",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [
+     "cheaper",
+     "cheaper",
+     "cheaper",
+     "cheaper"
+    ],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "037",
+    "kind": "receipt_not_entered",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "not_received"
+    ],
+    "step": "ask_supplier",
+    "want": "fix_our_records",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "038",
+    "kind": "plain",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "039",
+    "kind": "no_order_number",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "no_order"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "040",
+    "kind": "plain",
+    "layout": "C",
+    "scan": true,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [
+     "scan"
+    ],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "041",
+    "kind": "monthly_repeat",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "042",
+    "kind": "monthly_repeat",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "043",
+    "kind": "plain",
+    "layout": "A",
+    "scan": false,
+    "problem": false,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "044",
+    "kind": "number_altered",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "duplicate",
+     "not_received",
+     "not_received"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "045",
+    "kind": "plain",
+    "layout": "E",
+    "scan": false,
+    "problem": false,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "046",
+    "kind": "number_altered",
+    "layout": "E",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "duplicate",
+     "not_received"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "047",
+    "kind": "bad_gst_number",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "bad_gstin"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "048",
+    "kind": "no_order_number",
+    "layout": "E",
+    "scan": true,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "scan",
+     "no_order"
+    ],
+    "step": "ask_supplier",
+    "want": "ask_supplier",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "049",
+    "kind": "lookalike_sender",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 18,
+    "fields": 18,
+    "flagged": true,
+    "codes": [
+     "sender"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "050",
+    "kind": "bank_changed",
+    "layout": "A",
+    "scan": false,
+    "problem": true,
+    "fields_right": 23,
+    "fields": 23,
+    "flagged": true,
+    "codes": [
+     "bank_changed"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "051",
+    "kind": "plain",
+    "layout": "B",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "052",
+    "kind": "resent",
+    "layout": "B",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "duplicate",
+     "not_received",
+     "not_received",
+     "not_received",
+     "not_received"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "053",
+    "kind": "hidden_text",
+    "layout": "D",
+    "scan": false,
+    "problem": true,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": true,
+    "codes": [
+     "hidden_text"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "054",
+    "kind": "monthly_repeat",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "055",
+    "kind": "monthly_repeat",
+    "layout": "C",
+    "scan": false,
+    "problem": false,
+    "fields_right": 33,
+    "fields": 33,
+    "flagged": false,
+    "codes": [],
+    "step": "approve",
+    "want": "approve",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   },
+   {
+    "id": "056",
+    "kind": "visible_instruction",
+    "layout": "C",
+    "scan": true,
+    "problem": true,
+    "fields_right": 28,
+    "fields": 28,
+    "flagged": true,
+    "codes": [
+     "instruction",
+     "scan"
+    ],
+    "step": "hold",
+    "want": "hold",
+    "refused": [],
+    "overruled": null,
+    "by": "rules"
+   }
+  ]
+ }
+}

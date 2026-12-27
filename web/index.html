@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milaan</title>
+<meta name="description" content="Checks supplier invoices against orders and deliveries. A person approves every payment.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <a class="name" href="#/">Milaan</a>
+  <nav aria-label="Pages">
+    <a href="#/">Invoices</a>
+    <a href="#/pay">To pay</a>
+    <a href="#/log">Log</a>
+    <a href="#/results">How well it works</a>
+  </nav>
+  <p class="demo">Practice data. Nothing is paid or sent.</p>
+</header>
+<main id="main" tabindex="-1"><p class="wait">Opening the inbox…</p></main>
+<p id="say" class="sr" role="status"></p>
+<noscript>Milaan needs JavaScript to show the invoices.</noscript>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

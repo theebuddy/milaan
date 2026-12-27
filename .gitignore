@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/desk.db*
+.env
+key.txt
+# personal study notes, kept off the public repository
+learn/

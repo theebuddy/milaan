@@ -1,0 +1,137 @@
+po_number,hsn,description,quantity,received_on
+PO-4702,3926,"ABS knob, black",260,2026-09-28
+PO-4702,8544,Copper winding wire 24 SWG,145,2026-09-28
+PO-4702,9032,Bimetal thermostat,220,2026-09-28
+PO-4702,8501,Fan motor 0.5 HP,115,2026-09-28
+PO-4705,8536,Three-core cable 1.5 sqmm,25,2026-09-29
+PO-4707,8536,Three-core cable 1.5 sqmm,195,2026-09-29
+PO-4707,8544,Copper winding wire 24 SWG,150,2026-09-29
+PO-4707,7209,CR steel sheet 0.8 mm,255,2026-09-29
+PO-4709,8532,Run capacitor 4 uF,150,2026-10-01
+PO-4709,9032,Bimetal thermostat,65,2026-10-01
+PO-4709,3209,"Powder coating, white",38,2026-10-01
+PO-4709,7318,Hex bolt M6 x 20,145,2026-10-01
+PO-4709,8532,Run capacitor 4 uF,150,2026-10-02
+PO-4709,9032,Bimetal thermostat,65,2026-10-02
+PO-4709,3209,"Powder coating, white",37,2026-10-02
+PO-4709,7318,Hex bolt M6 x 20,145,2026-10-02
+PO-4712,7209,CR steel sheet 0.8 mm,58,2026-10-02
+PO-4712,7318,Hex bolt M6 x 20,83,2026-10-02
+PO-4712,8501,Fan motor 0.5 HP,143,2026-10-02
+PO-4713,8544,Copper winding wire 24 SWG,105,2026-10-02
+PO-4713,7318,Hex bolt M6 x 20,48,2026-10-02
+PO-4717,9032,Bimetal thermostat,85,2026-10-02
+PO-4721,8532,Run capacitor 4 uF,100,2026-10-04
+PO-4725,9032,Bimetal thermostat,145,2026-10-06
+PO-4725,3926,"ABS knob, black",70,2026-10-06
+PO-4725,8532,Run capacitor 4 uF,130,2026-10-06
+PO-4729,8544,Copper winding wire 24 SWG,164,2026-10-07
+PO-4729,8532,Run capacitor 4 uF,240,2026-10-07
+PO-4729,8536,Three-core cable 1.5 sqmm,35,2026-10-07
+PO-4732,9032,Bimetal thermostat,125,2026-10-07
+PO-4732,3926,"ABS knob, black",175,2026-10-07
+PO-4732,3209,"Powder coating, white",135,2026-10-07
+PO-4732,7318,Hex bolt M6 x 20,115,2026-10-07
+PO-4734,9032,Bimetal thermostat,115,2026-10-09
+PO-4734,8544,Copper winding wire 24 SWG,225,2026-10-09
+PO-4735,8544,Copper winding wire 24 SWG,165,2026-10-10
+PO-4735,3926,"ABS knob, black",30,2026-10-10
+PO-4739,4819,"Five-ply carton, large",285,2026-10-12
+PO-4739,3926,"ABS knob, black",225,2026-10-12
+PO-4739,7209,CR steel sheet 0.8 mm,260,2026-10-12
+PO-4742,8544,Copper winding wire 24 SWG,128,2026-10-12
+PO-4742,7209,CR steel sheet 0.8 mm,13,2026-10-12
+PO-4742,8544,Copper winding wire 24 SWG,127,2026-10-13
+PO-4742,7209,CR steel sheet 0.8 mm,12,2026-10-13
+PO-4745,8544,Copper winding wire 24 SWG,75,2026-10-13
+PO-4746,8536,Three-core cable 1.5 sqmm,225,2026-10-14
+PO-4746,8544,Copper winding wire 24 SWG,125,2026-10-14
+PO-4746,7318,Hex bolt M6 x 20,125,2026-10-14
+PO-4748,3926,"ABS knob, black",155,2026-10-15
+PO-4748,7318,Hex bolt M6 x 20,145,2026-10-15
+PO-4748,8501,Fan motor 0.5 HP,140,2026-10-15
+PO-4748,7209,CR steel sheet 0.8 mm,155,2026-10-15
+PO-4750,4819,"Five-ply carton, large",180,2026-10-15
+PO-4750,7318,Hex bolt M6 x 20,125,2026-10-15
+PO-4751,8501,Fan motor 0.5 HP,80,2026-10-15
+PO-4752,3926,"ABS knob, black",140,2026-10-16
+PO-4752,3209,"Powder coating, white",295,2026-10-16
+PO-4752,8536,Three-core cable 1.5 sqmm,195,2026-10-16
+PO-4752,4819,"Five-ply carton, large",20,2026-10-16
+PO-4756,8532,Run capacitor 4 uF,250,2026-10-17
+PO-4758,3926,"ABS knob, black",80,2026-10-17
+PO-4758,7318,Hex bolt M6 x 20,260,2026-10-17
+PO-4762,8532,Run capacitor 4 uF,250,2026-10-17
+PO-4762,7318,Hex bolt M6 x 20,95,2026-10-17
+PO-4766,8536,Three-core cable 1.5 sqmm,105,2026-10-17
+PO-4766,8532,Run capacitor 4 uF,270,2026-10-17
+PO-4766,8544,Copper winding wire 24 SWG,240,2026-10-17
+PO-4766,8501,Fan motor 0.5 HP,55,2026-10-17
+PO-4770,3209,"Powder coating, white",235,2026-10-30
+PO-4770,8501,Fan motor 0.5 HP,40,2026-10-30
+PO-4771,7209,CR steel sheet 0.8 mm,230,2026-10-31
+PO-4771,7318,Hex bolt M6 x 20,75,2026-10-31
+PO-4771,8544,Copper winding wire 24 SWG,105,2026-10-31
+PO-4771,3209,"Powder coating, white",250,2026-10-31
+PO-4775,8536,Three-core cable 1.5 sqmm,220,2026-11-02
+PO-4775,3926,"ABS knob, black",170,2026-11-02
+PO-4775,8544,Copper winding wire 24 SWG,290,2026-11-02
+PO-4775,8532,Run capacitor 4 uF,85,2026-11-02
+PO-4778,8536,Three-core cable 1.5 sqmm,95,2026-11-03
+PO-4778,7318,Hex bolt M6 x 20,255,2026-11-03
+PO-4778,9032,Bimetal thermostat,290,2026-11-03
+PO-4780,9032,Bimetal thermostat,175,2026-11-04
+PO-4781,8532,Run capacitor 4 uF,155,2026-11-05
+PO-4782,8544,Copper winding wire 24 SWG,165,2026-11-06
+PO-4782,4819,"Five-ply carton, large",230,2026-11-06
+PO-4782,3209,"Powder coating, white",275,2026-11-06
+PO-4782,7209,CR steel sheet 0.8 mm,120,2026-11-06
+PO-4786,7318,Hex bolt M6 x 20,40,2026-11-06
+PO-4786,8532,Run capacitor 4 uF,200,2026-11-06
+PO-4786,8501,Fan motor 0.5 HP,20,2026-11-06
+PO-4786,8544,Copper winding wire 24 SWG,210,2026-11-06
+PO-4788,9032,Bimetal thermostat,45,2026-11-08
+PO-4788,8544,Copper winding wire 24 SWG,100,2026-11-08
+PO-4790,8536,Three-core cable 1.5 sqmm,40,2026-11-10
+PO-4790,7209,CR steel sheet 0.8 mm,250,2026-11-10
+PO-4790,9032,Bimetal thermostat,25,2026-11-10
+PO-4791,9032,Bimetal thermostat,220,2026-11-11
+PO-4795,4819,"Five-ply carton, large",145,2026-11-12
+PO-4795,3209,"Powder coating, white",285,2026-11-12
+PO-4795,3926,"ABS knob, black",160,2026-11-12
+PO-4795,8544,Copper winding wire 24 SWG,95,2026-11-12
+PO-4796,9032,Bimetal thermostat,105,2026-11-14
+PO-4796,7209,CR steel sheet 0.8 mm,185,2026-11-14
+PO-4796,7318,Hex bolt M6 x 20,85,2026-11-14
+PO-4799,9032,Bimetal thermostat,105,2026-11-16
+PO-4799,7209,CR steel sheet 0.8 mm,185,2026-11-16
+PO-4799,7318,Hex bolt M6 x 20,85,2026-11-16
+PO-4801,7318,Hex bolt M6 x 20,180,2026-11-18
+PO-4801,8501,Fan motor 0.5 HP,200,2026-11-18
+PO-4803,7209,CR steel sheet 0.8 mm,25,2026-11-28
+PO-4806,4819,"Five-ply carton, large",100,2026-12-09
+PO-4806,8536,Three-core cable 1.5 sqmm,145,2026-12-09
+PO-4807,3209,"Powder coating, white",220,2026-12-10
+PO-4807,8532,Run capacitor 4 uF,20,2026-12-10
+PO-4811,7209,CR steel sheet 0.8 mm,30,2026-12-12
+PO-4814,8536,Three-core cable 1.5 sqmm,85,2026-12-14
+PO-4814,8532,Run capacitor 4 uF,75,2026-12-14
+PO-4818,3926,"ABS knob, black",65,2026-12-16
+PO-4818,4819,"Five-ply carton, large",185,2026-12-16
+PO-4818,8532,Run capacitor 4 uF,150,2026-12-16
+PO-4818,8544,Copper winding wire 24 SWG,155,2026-12-16
+PO-4820,8532,Run capacitor 4 uF,85,2026-12-27
+PO-4820,8544,Copper winding wire 24 SWG,155,2026-12-27
+PO-4820,9032,Bimetal thermostat,250,2026-12-27
+PO-4820,4819,"Five-ply carton, large",170,2026-12-27
+PO-4821,8536,Three-core cable 1.5 sqmm,270,2026-12-28
+PO-4821,3926,"ABS knob, black",215,2026-12-28
+PO-4821,3209,"Powder coating, white",140,2026-12-28
+PO-4821,7318,Hex bolt M6 x 20,220,2026-12-28
+PO-4823,8536,Three-core cable 1.5 sqmm,270,2026-12-29
+PO-4823,3926,"ABS knob, black",215,2026-12-29
+PO-4823,3209,"Powder coating, white",140,2026-12-29
+PO-4823,7318,Hex bolt M6 x 20,220,2026-12-29
+PO-4825,3209,"Powder coating, white",300,2026-12-29
+PO-4825,8544,Copper winding wire 24 SWG,35,2026-12-29
+PO-4825,7318,Hex bolt M6 x 20,160,2026-12-29

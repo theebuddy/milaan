@@ -1,0 +1,76 @@
+po_number,description,hsn,quantity,rate,gst_rate
+PO-4502,CR steel sheet 0.8 mm,7209,145,70.30,18
+PO-4502,Copper winding wire 24 SWG,8544,290,873.65,18
+PO-4502,"ABS knob, black",3926,140,10.34,18
+PO-4506,"Powder coating, white",3209,220,286.16,18
+PO-4506,Three-core cable 1.5 sqmm,8536,265,41.00,18
+PO-4506,Copper winding wire 24 SWG,8544,125,813.10,18
+PO-4506,"Five-ply carton, large",4819,115,48.96,5
+PO-4507,CR steel sheet 0.8 mm,7209,165,79.18,18
+PO-4511,Copper winding wire 24 SWG,8544,20,865.00,18
+PO-4511,"Powder coating, white",3209,295,321.20,18
+PO-4511,"ABS knob, black",3926,115,10.12,18
+PO-4511,Three-core cable 1.5 sqmm,8536,85,39.77,18
+PO-4514,Three-core cable 1.5 sqmm,8536,125,41.41,18
+PO-4516,Three-core cable 1.5 sqmm,8536,135,42.23,18
+PO-4518,Fan motor 0.5 HP,8501,280,1821.60,18
+PO-4518,Three-core cable 1.5 sqmm,8536,250,40.18,18
+PO-4518,"Five-ply carton, large",4819,70,52.32,5
+PO-4518,Copper winding wire 24 SWG,8544,80,899.60,18
+PO-4519,"ABS knob, black",3926,100,10.89,18
+PO-4522,Copper winding wire 24 SWG,8544,90,925.55,18
+PO-4522,Fan motor 0.5 HP,8501,195,1729.60,18
+PO-4523,"Powder coating, white",3209,35,271.56,18
+PO-4523,Hex bolt M6 x 20,7318,75,4.04,18
+PO-4523,Run capacitor 4 uF,8532,135,66.96,18
+PO-4527,"ABS knob, black",3926,25,11.77,18
+PO-4527,Fan motor 0.5 HP,8501,130,1858.40,18
+PO-4527,CR steel sheet 0.8 mm,7209,30,68.08,18
+PO-4530,Fan motor 0.5 HP,8501,160,2005.60,18
+PO-4530,Copper winding wire 24 SWG,8544,135,804.45,18
+PO-4530,"ABS knob, black",3926,255,10.56,18
+PO-4531,CR steel sheet 0.8 mm,7209,230,76.96,18
+PO-4531,Hex bolt M6 x 20,7318,140,4.40,18
+PO-4531,Three-core cable 1.5 sqmm,8536,20,38.54,18
+PO-4531,"Five-ply carton, large",4819,45,45.12,5
+PO-4534,Three-core cable 1.5 sqmm,8536,285,44.69,18
+PO-4534,Hex bolt M6 x 20,7318,45,4.32,18
+PO-4534,"ABS knob, black",3926,260,11.88,18
+PO-4534,Run capacitor 4 uF,8532,25,62.62,18
+PO-4535,Three-core cable 1.5 sqmm,8536,135,41.41,18
+PO-4535,Hex bolt M6 x 20,7318,65,3.92,18
+PO-4535,"Five-ply carton, large",4819,185,46.56,5
+PO-4535,CR steel sheet 0.8 mm,7209,260,75.48,18
+PO-4538,"Powder coating, white",3209,300,286.16,18
+PO-4538,Run capacitor 4 uF,8532,140,61.38,18
+PO-4539,Fan motor 0.5 HP,8501,170,1840.00,18
+PO-4539,Copper winding wire 24 SWG,8544,85,908.25,18
+PO-4539,Hex bolt M6 x 20,7318,140,4.32,18
+PO-4542,"Five-ply carton, large",4819,145,50.88,5
+PO-4542,CR steel sheet 0.8 mm,7209,80,68.08,18
+PO-4542,Fan motor 0.5 HP,8501,265,1840.00,18
+PO-4543,Copper winding wire 24 SWG,8544,280,925.55,18
+PO-4543,Run capacitor 4 uF,8532,100,60.14,18
+PO-4543,"ABS knob, black",3926,245,10.12,18
+PO-4545,Bimetal thermostat,9032,145,133.65,18
+PO-4545,"ABS knob, black",3926,45,11.55,18
+PO-4545,Fan motor 0.5 HP,8501,250,1913.60,18
+PO-4546,"ABS knob, black",3926,120,10.78,18
+PO-4546,Three-core cable 1.5 sqmm,8536,50,38.95,18
+PO-4546,Bimetal thermostat,9032,85,133.65,18
+PO-4546,Run capacitor 4 uF,8532,140,58.28,18
+PO-4547,"ABS knob, black",3926,160,11.22,18
+PO-4547,Copper winding wire 24 SWG,8544,195,908.25,18
+PO-4547,CR steel sheet 0.8 mm,7209,265,74.00,18
+PO-4549,Fan motor 0.5 HP,8501,205,1729.60,18
+PO-4549,"ABS knob, black",3926,260,10.89,18
+PO-4549,Hex bolt M6 x 20,7318,160,4.32,18
+PO-4549,Run capacitor 4 uF,8532,195,62.62,18
+PO-4552,Fan motor 0.5 HP,8501,205,1729.60,18
+PO-4552,"ABS knob, black",3926,260,10.89,18
+PO-4552,Hex bolt M6 x 20,7318,160,4.32,18
+PO-4552,Run capacitor 4 uF,8532,195,62.62,18
+PO-4555,Run capacitor 4 uF,8532,20,64.48,18
+PO-4555,"Powder coating, white",3209,25,318.28,18
+PO-4555,Copper winding wire 24 SWG,8544,30,934.20,18
+PO-4555,"Five-ply carton, large",4819,145,52.32,5

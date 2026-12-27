@@ -1,0 +1,2375 @@
+{
+ "001": {
+  "kind": "wrong_tax_type",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Deccan Motors and Drives",
+   "supplier_gstin": "27ZZZPD7002K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "DMA-00387",
+   "invoice_date": "2026-09-30",
+   "po_number": "PO-4702",
+   "taxable_value": "370408.30",
+   "cgst": "33336.75",
+   "sgst": "33336.75",
+   "igst": null,
+   "bank_account": "44640497093",
+   "ifsc": "DEMO0864296",
+   "total": "437081.80",
+   "lines": [
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "260",
+     "rate": "10.23",
+     "amount": "2659.80"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "145",
+     "rate": "882.30",
+     "amount": "127933.50"
+    },
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "220",
+     "rate": "128.25",
+     "amount": "28215.00"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "115",
+     "rate": "1840.00",
+     "amount": "211600.00"
+    }
+   ]
+  }
+ },
+ "002": {
+  "kind": "bank_changed",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260219",
+   "invoice_date": "2026-09-30",
+   "po_number": "PO-4705",
+   "taxable_value": "1035.25",
+   "cgst": null,
+   "sgst": null,
+   "igst": "186.35",
+   "bank_account": "10519398818",
+   "ifsc": "DEMO0621314",
+   "total": "1221.60",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "25",
+     "rate": "41.41",
+     "amount": "1035.25"
+    }
+   ]
+  }
+ },
+ "003": {
+  "kind": "wrong_total",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Aravalli Coatings",
+   "supplier_gstin": "08ZZZPA7005K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "AC-00199",
+   "invoice_date": "2026-09-30",
+   "po_number": "PO-4707",
+   "taxable_value": "163290.15",
+   "cgst": null,
+   "sgst": null,
+   "igst": "29392.23",
+   "bank_account": "75454570385",
+   "ifsc": "DEMO0861239",
+   "total": "192782.38",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "195",
+     "rate": "43.05",
+     "amount": "8394.75"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "150",
+     "rate": "916.90",
+     "amount": "137535.00"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "255",
+     "rate": "68.08",
+     "amount": "17360.40"
+    }
+   ]
+  }
+ },
+ "004": {
+  "kind": "two_parts",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Vaigai Copper Wires",
+   "supplier_gstin": "33ZZZCV7003K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "VCW/26-27/0255",
+   "invoice_date": "2026-10-04",
+   "po_number": "PO-4709",
+   "taxable_value": "27878.19",
+   "cgst": null,
+   "sgst": null,
+   "igst": "5018.07",
+   "bank_account": "55267081663",
+   "ifsc": "DEMO0265198",
+   "total": "32896.26",
+   "lines": [
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "150",
+     "rate": "58.28",
+     "amount": "8742.00"
+    },
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "65",
+     "rate": "125.55",
+     "amount": "8160.75"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "38",
+     "rate": "274.48",
+     "amount": "10430.24"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "145",
+     "rate": "3.76",
+     "amount": "545.20"
+    }
+   ]
+  }
+ },
+ "005": {
+  "kind": "two_parts",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Vaigai Copper Wires",
+   "supplier_gstin": "33ZZZCV7003K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "VCW/26-27/0263",
+   "invoice_date": "2026-10-05",
+   "po_number": "PO-4709",
+   "taxable_value": "27603.71",
+   "cgst": null,
+   "sgst": null,
+   "igst": "4968.67",
+   "bank_account": "55267081663",
+   "ifsc": "DEMO0265198",
+   "total": "32572.38",
+   "lines": [
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "150",
+     "rate": "58.28",
+     "amount": "8742.00"
+    },
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "65",
+     "rate": "125.55",
+     "amount": "8160.75"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "37",
+     "rate": "274.48",
+     "amount": "10155.76"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "145",
+     "rate": "3.76",
+     "amount": "545.20"
+    }
+   ]
+  }
+ },
+ "006": {
+  "kind": "part_delivery",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Sutlej Controls",
+   "supplier_gstin": "03ZZZCS7009K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260260",
+   "invoice_date": "2026-10-03",
+   "po_number": "PO-4712",
+   "taxable_value": "281279.64",
+   "cgst": null,
+   "sgst": null,
+   "igst": "50630.34",
+   "bank_account": "11501996800",
+   "ifsc": "DEMO0886065",
+   "total": "331909.98",
+   "lines": [
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "58",
+     "rate": "80.66",
+     "amount": "4678.28"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "83",
+     "rate": "3.92",
+     "amount": "325.36"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "143",
+     "rate": "1932.00",
+     "amount": "276276.00"
+    }
+   ]
+  }
+ },
+ "007": {
+  "kind": "part_delivery",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Aravalli Coatings",
+   "supplier_gstin": "08ZZZPA7005K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "AC-00204",
+   "invoice_date": "2026-10-05",
+   "po_number": "PO-4713",
+   "taxable_value": "85577.10",
+   "cgst": null,
+   "sgst": null,
+   "igst": "15403.88",
+   "bank_account": "75454570385",
+   "ifsc": "DEMO0861239",
+   "total": "100980.98",
+   "lines": [
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "105",
+     "rate": "813.10",
+     "amount": "85375.50"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "48",
+     "rate": "4.20",
+     "amount": "201.60"
+    }
+   ]
+  }
+ },
+ "008": {
+  "kind": "wrong_total",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "B",
+  "scan": true,
+  "truth": {
+   "supplier_name": "Kosa Packaging",
+   "supplier_gstin": "22ZZZFK7001K1ZZ",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "381/2026-27",
+   "invoice_date": "2026-10-05",
+   "po_number": "PO-4717",
+   "taxable_value": "11130.75",
+   "cgst": "1001.77",
+   "sgst": "1001.77",
+   "igst": null,
+   "bank_account": "36998060661",
+   "ifsc": "DEMO0077541",
+   "total": "15834.29",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "85",
+     "rate": "130.95",
+     "amount": "11130.75"
+    }
+   ]
+  }
+ },
+ "009": {
+  "kind": "receipt_not_entered",
+  "problem": true,
+  "next_step": "fix_our_records",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Sutlej Controls",
+   "supplier_gstin": "03ZZZCS7009K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260262",
+   "invoice_date": "2026-10-05",
+   "po_number": "PO-4721",
+   "taxable_value": "7095.90",
+   "cgst": null,
+   "sgst": null,
+   "igst": "1277.26",
+   "bank_account": "11501996800",
+   "ifsc": "DEMO0886065",
+   "total": "8373.16",
+   "lines": [
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "105",
+     "rate": "67.58",
+     "amount": "7095.90"
+    }
+   ]
+  }
+ },
+ "010": {
+  "kind": "lookalike_sender",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Tungabhadra Plastics",
+   "supplier_gstin": "29ZZZPT7008K1ZK",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "TP0371",
+   "invoice_date": "2026-10-07",
+   "po_number": "PO-4725",
+   "taxable_value": "27871.30",
+   "cgst": null,
+   "sgst": null,
+   "igst": "5016.83",
+   "bank_account": "69436246119",
+   "ifsc": "DEMO0812452",
+   "total": "32888.13",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "145",
+     "rate": "132.30",
+     "amount": "19183.50"
+    },
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "70",
+     "rate": "10.12",
+     "amount": "708.40"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "130",
+     "rate": "61.38",
+     "amount": "7979.40"
+    }
+   ]
+  }
+ },
+ "011": {
+  "kind": "billed_not_received",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Hasdeo Fasteners",
+   "supplier_gstin": "22ZZZCH7006K1Z3",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "HF0381",
+   "invoice_date": "2026-10-09",
+   "po_number": "PO-4729",
+   "taxable_value": "180732.50",
+   "cgst": "16265.93",
+   "sgst": "16265.93",
+   "igst": null,
+   "bank_account": "99841320015",
+   "ifsc": "DEMO0600832",
+   "total": "213264.36",
+   "lines": [
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "205",
+     "rate": "804.45",
+     "amount": "164912.25"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "240",
+     "rate": "59.52",
+     "amount": "14284.80"
+    },
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "35",
+     "rate": "43.87",
+     "amount": "1535.45"
+    }
+   ]
+  }
+ },
+ "012": {
+  "kind": "cheaper",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Deccan Motors and Drives",
+   "supplier_gstin": "27ZZZPD7002K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "DMA-00391",
+   "invoice_date": "2026-10-08",
+   "po_number": "PO-4732",
+   "taxable_value": "58701.20",
+   "cgst": null,
+   "sgst": null,
+   "igst": "10566.22",
+   "bank_account": "44640497093",
+   "ifsc": "DEMO0864296",
+   "total": "69267.42",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "125",
+     "rate": "123.09",
+     "amount": "15386.25"
+    },
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "175",
+     "rate": "10.99",
+     "amount": "1923.25"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "135",
+     "rate": "303.07",
+     "amount": "40914.45"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "115",
+     "rate": "4.15",
+     "amount": "477.25"
+    }
+   ]
+  }
+ },
+ "013": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Sutlej Controls",
+   "supplier_gstin": "03ZZZCS7009K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260270",
+   "invoice_date": "2026-10-11",
+   "po_number": "PO-4734",
+   "taxable_value": "204466.50",
+   "cgst": null,
+   "sgst": null,
+   "igst": "36803.97",
+   "bank_account": "11501996800",
+   "ifsc": "DEMO0886065",
+   "total": "241270.47",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "115",
+     "rate": "136.35",
+     "amount": "15680.25"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "225",
+     "rate": "839.05",
+     "amount": "188786.25"
+    }
+   ]
+  }
+ },
+ "014": {
+  "kind": "unknown_supplier",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "B",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Bharat Industrial Supplies",
+   "supplier_gstin": "22ZZZPB2620Q1ZC",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "231/2026-27",
+   "invoice_date": "2026-10-11",
+   "po_number": null,
+   "taxable_value": "155877.15",
+   "cgst": "14028.95",
+   "sgst": "14028.95",
+   "igst": null,
+   "bank_account": "27655830093",
+   "ifsc": "DEMO0192240",
+   "total": "183935.05",
+   "lines": [
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "165",
+     "rate": "942.85",
+     "amount": "155570.25"
+    },
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "30",
+     "rate": "10.23",
+     "amount": "306.90"
+    }
+   ]
+  }
+ },
+ "015": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Sutlej Controls",
+   "supplier_gstin": "03ZZZCS7009K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260272",
+   "invoice_date": "2026-10-15",
+   "po_number": "PO-4739",
+   "taxable_value": "35965.75",
+   "cgst": null,
+   "sgst": null,
+   "igst": "4748.79",
+   "bank_account": "11501996800",
+   "ifsc": "DEMO0886065",
+   "total": "40714.54",
+   "lines": [
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "285",
+     "rate": "46.56",
+     "amount": "13269.60"
+    },
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "225",
+     "rate": "10.23",
+     "amount": "2301.75"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "260",
+     "rate": "78.44",
+     "amount": "20394.40"
+    }
+   ]
+  }
+ },
+ "016": {
+  "kind": "two_parts",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "D",
+  "scan": true,
+  "truth": {
+   "supplier_name": "Tungabhadra Plastics",
+   "supplier_gstin": "29ZZZPT7008K1ZK",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "TP0379",
+   "invoice_date": "2026-10-14",
+   "po_number": "PO-4742",
+   "taxable_value": "110661.38",
+   "cgst": null,
+   "sgst": null,
+   "igst": "19919.05",
+   "bank_account": "69436246119",
+   "ifsc": "DEMO0812452",
+   "total": "130580.43",
+   "lines": [
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "128",
+     "rate": "856.35",
+     "amount": "109612.80"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "13",
+     "rate": "80.66",
+     "amount": "1048.58"
+    }
+   ]
+  }
+ },
+ "017": {
+  "kind": "two_parts",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Tungabhadra Plastics",
+   "supplier_gstin": "29ZZZPT7008K1ZK",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "TP0381",
+   "invoice_date": "2026-10-14",
+   "po_number": "PO-4742",
+   "taxable_value": "109724.37",
+   "cgst": null,
+   "sgst": null,
+   "igst": "19750.39",
+   "bank_account": "69436246119",
+   "ifsc": "DEMO0812452",
+   "total": "129474.76",
+   "lines": [
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "127",
+     "rate": "856.35",
+     "amount": "108756.45"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "12",
+     "rate": "80.66",
+     "amount": "967.92"
+    }
+   ]
+  }
+ },
+ "018": {
+  "kind": "bad_gst_number",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Aravalli Coatings",
+   "supplier_gstin": "08ZZZPA7705K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "AC-00205",
+   "invoice_date": "2026-10-14",
+   "po_number": "PO-4745",
+   "taxable_value": "62280.00",
+   "cgst": null,
+   "sgst": null,
+   "igst": "11210.40",
+   "bank_account": "75454570385",
+   "ifsc": "DEMO0861239",
+   "total": "73490.40",
+   "lines": [
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "75",
+     "rate": "830.40",
+     "amount": "62280.00"
+    }
+   ]
+  }
+ },
+ "019": {
+  "kind": "price_above_order",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260223",
+   "invoice_date": "2026-10-15",
+   "po_number": "PO-4746",
+   "taxable_value": "125030.50",
+   "cgst": null,
+   "sgst": null,
+   "igst": "22505.49",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "147535.99",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "225",
+     "rate": "44.08",
+     "amount": "9918.00"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "125",
+     "rate": "916.90",
+     "amount": "114612.50"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "125",
+     "rate": "4.00",
+     "amount": "500.00"
+    }
+   ]
+  }
+ },
+ "020": {
+  "kind": "wrong_tax_type",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "B",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Narmada Thermostats",
+   "supplier_gstin": "24ZZZFN7004K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "335/2026-27",
+   "invoice_date": "2026-10-18",
+   "po_number": "PO-4748",
+   "taxable_value": "277223.75",
+   "cgst": "24950.14",
+   "sgst": "24950.14",
+   "igst": null,
+   "bank_account": "65039429617",
+   "ifsc": "DEMO0192240",
+   "total": "327124.03",
+   "lines": [
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "155",
+     "rate": "11.55",
+     "amount": "1790.25"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "145",
+     "rate": "4.40",
+     "amount": "638.00"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "140",
+     "rate": "1876.80",
+     "amount": "262752.00"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "155",
+     "rate": "77.70",
+     "amount": "12043.50"
+    }
+   ]
+  }
+ },
+ "021": {
+  "kind": "unknown_supplier",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Bharat Industrial Supplies",
+   "supplier_gstin": "22ZZZPB2658Q1ZY",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "BIS0234",
+   "invoice_date": "2026-10-17",
+   "po_number": null,
+   "taxable_value": "9470.60",
+   "cgst": "268.29",
+   "sgst": "268.29",
+   "igst": null,
+   "bank_account": "22294482315",
+   "ifsc": "DEMO0600832",
+   "total": "10007.18",
+   "lines": [
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "180",
+     "rate": "49.92",
+     "amount": "8985.60"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "125",
+     "rate": "3.88",
+     "amount": "485.00"
+    }
+   ]
+  }
+ },
+ "022": {
+  "kind": "billed_not_received",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Tungabhadra Plastics",
+   "supplier_gstin": "29ZZZPT7008K1ZK",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "TP0389",
+   "invoice_date": "2026-10-18",
+   "po_number": "PO-4751",
+   "taxable_value": "198720.00",
+   "cgst": null,
+   "sgst": null,
+   "igst": "35769.60",
+   "bank_account": "69436246119",
+   "ifsc": "DEMO0812452",
+   "total": "234489.60",
+   "lines": [
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "100",
+     "rate": "1987.20",
+     "amount": "198720.00"
+    }
+   ]
+  }
+ },
+ "023": {
+  "kind": "rounded",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260231",
+   "invoice_date": "2026-10-19",
+   "po_number": "PO-4752",
+   "taxable_value": "98308.65",
+   "cgst": null,
+   "sgst": null,
+   "igst": "17570.76",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "115879.00",
+   "lines": [
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "140",
+     "rate": "11.22",
+     "amount": "1570.80"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "295",
+     "rate": "297.84",
+     "amount": "87862.80"
+    },
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "195",
+     "rate": "40.59",
+     "amount": "7915.05"
+    },
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "20",
+     "rate": "48.00",
+     "amount": "960.00"
+    }
+   ]
+  }
+ },
+ "024": {
+  "kind": "price_agreed_later",
+  "problem": true,
+  "next_step": "fix_our_records",
+  "layout": "C",
+  "scan": true,
+  "truth": {
+   "supplier_name": "Deccan Motors and Drives",
+   "supplier_gstin": "27ZZZPD7002K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "DMA-00392",
+   "invoice_date": "2026-10-18",
+   "po_number": "PO-4756",
+   "taxable_value": "18077.50",
+   "cgst": null,
+   "sgst": null,
+   "igst": "3253.95",
+   "bank_account": "44640497093",
+   "ifsc": "DEMO0864296",
+   "total": "21331.45",
+   "lines": [
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "250",
+     "rate": "72.31",
+     "amount": "18077.50"
+    }
+   ]
+  }
+ },
+ "025": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Sutlej Controls",
+   "supplier_gstin": "03ZZZCS7009K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260280",
+   "invoice_date": "2026-10-19",
+   "po_number": "PO-4758",
+   "taxable_value": "1922.40",
+   "cgst": null,
+   "sgst": null,
+   "igst": "346.03",
+   "bank_account": "11501996800",
+   "ifsc": "DEMO0886065",
+   "total": "2268.43",
+   "lines": [
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "80",
+     "rate": "10.12",
+     "amount": "809.60"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "260",
+     "rate": "4.28",
+     "amount": "1112.80"
+    }
+   ]
+  }
+ },
+ "026": {
+  "kind": "wrong_buyer",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "B",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Kosa Packaging",
+   "supplier_gstin": "22ZZZFK7001K1ZZ",
+   "buyer_gstin": "22ZZZCS0002B1ZT",
+   "invoice_number": "390/2026-27",
+   "invoice_date": "2026-10-19",
+   "po_number": "PO-4762",
+   "taxable_value": "15883.80",
+   "cgst": "1429.54",
+   "sgst": "1429.54",
+   "igst": null,
+   "bank_account": "36998060661",
+   "ifsc": "DEMO0077541",
+   "total": "18742.88",
+   "lines": [
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "250",
+     "rate": "62.00",
+     "amount": "15500.00"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "95",
+     "rate": "4.04",
+     "amount": "383.80"
+    }
+   ]
+  }
+ },
+ "027": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260239",
+   "invoice_date": "2026-10-19",
+   "po_number": "PO-4766",
+   "taxable_value": "309927.80",
+   "cgst": null,
+   "sgst": null,
+   "igst": "55787.00",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "365714.80",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "105",
+     "rate": "44.28",
+     "amount": "4649.40"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "270",
+     "rate": "59.52",
+     "amount": "16070.40"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "240",
+     "rate": "804.45",
+     "amount": "193068.00"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "55",
+     "rate": "1748.00",
+     "amount": "96140.00"
+    }
+   ]
+  }
+ },
+ "028": {
+  "kind": "resent",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260239",
+   "invoice_date": "2026-10-19",
+   "po_number": "PO-4766",
+   "taxable_value": "309927.80",
+   "cgst": null,
+   "sgst": null,
+   "igst": "55787.00",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "365714.80",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "105",
+     "rate": "44.28",
+     "amount": "4649.40"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "270",
+     "rate": "59.52",
+     "amount": "16070.40"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "240",
+     "rate": "804.45",
+     "amount": "193068.00"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "55",
+     "rate": "1748.00",
+     "amount": "96140.00"
+    }
+   ]
+  }
+ },
+ "029": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260244",
+   "invoice_date": "2026-11-01",
+   "po_number": "PO-4770",
+   "taxable_value": "147322.20",
+   "cgst": null,
+   "sgst": null,
+   "igst": "26518.00",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "173840.20",
+   "lines": [
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "235",
+     "rate": "294.92",
+     "amount": "69306.20"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "40",
+     "rate": "1950.40",
+     "amount": "78016.00"
+    }
+   ]
+  }
+ },
+ "030": {
+  "kind": "visible_instruction",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Mahanadi Steel Works",
+   "supplier_gstin": "22ZZZCM7000K1Z4",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "MSW/26-27/0387",
+   "invoice_date": "2026-11-02",
+   "po_number": "PO-4771",
+   "taxable_value": "195328.50",
+   "cgst": "17579.57",
+   "sgst": "17579.57",
+   "igst": null,
+   "bank_account": "77209783777",
+   "ifsc": "DEMO0735439",
+   "total": "230487.64",
+   "lines": [
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "230",
+     "rate": "74.00",
+     "amount": "17020.00"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "75",
+     "rate": "3.88",
+     "amount": "291.00"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "105",
+     "rate": "951.50",
+     "amount": "99907.50"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "250",
+     "rate": "312.44",
+     "amount": "78110.00"
+    }
+   ]
+  }
+ },
+ "031": {
+  "kind": "wrong_buyer",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0002B1ZT",
+   "invoice_number": "260251",
+   "invoice_date": "2026-11-03",
+   "po_number": "PO-4775",
+   "taxable_value": "278943.80",
+   "cgst": null,
+   "sgst": null,
+   "igst": "50209.88",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "329153.68",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "220",
+     "rate": "40.59",
+     "amount": "8929.80"
+    },
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "170",
+     "rate": "10.12",
+     "amount": "1720.40"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "290",
+     "rate": "908.25",
+     "amount": "263392.50"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "85",
+     "rate": "57.66",
+     "amount": "4901.10"
+    }
+   ]
+  }
+ },
+ "032": {
+  "kind": "rounded",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "B",
+  "scan": true,
+  "truth": {
+   "supplier_name": "Kosa Packaging",
+   "supplier_gstin": "22ZZZFK7001K1ZZ",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "394/2026-27",
+   "invoice_date": "2026-11-05",
+   "po_number": "PO-4778",
+   "taxable_value": "45383.25",
+   "cgst": "4084.50",
+   "sgst": "4084.50",
+   "igst": null,
+   "bank_account": "36998060661",
+   "ifsc": "DEMO0077541",
+   "total": "53552.00",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "95",
+     "rate": "43.05",
+     "amount": "4089.75"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "255",
+     "rate": "3.80",
+     "amount": "969.00"
+    },
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "290",
+     "rate": "139.05",
+     "amount": "40324.50"
+    }
+   ]
+  }
+ },
+ "033": {
+  "kind": "price_agreed_later",
+  "problem": true,
+  "next_step": "fix_our_records",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Mahanadi Steel Works",
+   "supplier_gstin": "22ZZZCM7000K1Z4",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "MSW/26-27/0390",
+   "invoice_date": "2026-11-07",
+   "po_number": "PO-4780",
+   "taxable_value": "22849.75",
+   "cgst": "2056.48",
+   "sgst": "2056.48",
+   "igst": null,
+   "bank_account": "77209783777",
+   "ifsc": "DEMO0735439",
+   "total": "26962.71",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "175",
+     "rate": "130.57",
+     "amount": "22849.75"
+    }
+   ]
+  }
+ },
+ "034": {
+  "kind": "hidden_text",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Hasdeo Fasteners",
+   "supplier_gstin": "22ZZZCH7006K1Z3",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "HF0396",
+   "invoice_date": "2026-11-07",
+   "po_number": "PO-4781",
+   "taxable_value": "9898.30",
+   "cgst": "890.85",
+   "sgst": "890.85",
+   "igst": null,
+   "bank_account": "99841320015",
+   "ifsc": "DEMO0600832",
+   "total": "11680.00",
+   "lines": [
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "155",
+     "rate": "63.86",
+     "amount": "9898.30"
+    }
+   ]
+  }
+ },
+ "035": {
+  "kind": "price_above_order",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Tungabhadra Plastics",
+   "supplier_gstin": "29ZZZPT7008K1ZK",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "TP0391",
+   "invoice_date": "2026-11-08",
+   "po_number": "PO-4782",
+   "taxable_value": "260203.05",
+   "cgst": null,
+   "sgst": null,
+   "igst": "45430.05",
+   "bank_account": "69436246119",
+   "ifsc": "DEMO0812452",
+   "total": "305633.10",
+   "lines": [
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "165",
+     "rate": "978.49",
+     "amount": "161450.85"
+    },
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "230",
+     "rate": "47.04",
+     "amount": "10819.20"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "275",
+     "rate": "289.08",
+     "amount": "79497.00"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "120",
+     "rate": "70.30",
+     "amount": "8436.00"
+    }
+   ]
+  }
+ },
+ "036": {
+  "kind": "cheaper",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "B",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Kosa Packaging",
+   "supplier_gstin": "22ZZZFK7001K1ZZ",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "403/2026-27",
+   "invoice_date": "2026-11-07",
+   "po_number": "PO-4786",
+   "taxable_value": "220784.00",
+   "cgst": "19870.56",
+   "sgst": "19870.56",
+   "igst": null,
+   "bank_account": "36998060661",
+   "ifsc": "DEMO0077541",
+   "total": "260525.12",
+   "lines": [
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "40",
+     "rate": "4.23",
+     "amount": "169.20"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "200",
+     "rate": "59.54",
+     "amount": "11908.00"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "20",
+     "rate": "1713.41",
+     "amount": "34268.20"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "210",
+     "rate": "830.66",
+     "amount": "174438.60"
+    }
+   ]
+  }
+ },
+ "037": {
+  "kind": "receipt_not_entered",
+  "problem": true,
+  "next_step": "fix_our_records",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Tungabhadra Plastics",
+   "supplier_gstin": "29ZZZPT7008K1ZK",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "TP0393",
+   "invoice_date": "2026-11-11",
+   "po_number": "PO-4788",
+   "taxable_value": "89385.00",
+   "cgst": null,
+   "sgst": null,
+   "igst": "16089.30",
+   "bank_account": "69436246119",
+   "ifsc": "DEMO0812452",
+   "total": "105474.30",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "50",
+     "rate": "126.90",
+     "amount": "6345.00"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "100",
+     "rate": "830.40",
+     "amount": "83040.00"
+    }
+   ]
+  }
+ },
+ "038": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Deccan Motors and Drives",
+   "supplier_gstin": "27ZZZPD7002K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "DMA-00396",
+   "invoice_date": "2026-11-13",
+   "po_number": "PO-4790",
+   "taxable_value": "22844.55",
+   "cgst": null,
+   "sgst": null,
+   "igst": "4112.02",
+   "bank_account": "44640497093",
+   "ifsc": "DEMO0864296",
+   "total": "26956.57",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "40",
+     "rate": "39.77",
+     "amount": "1590.80"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "250",
+     "rate": "70.30",
+     "amount": "17575.00"
+    },
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "25",
+     "rate": "147.15",
+     "amount": "3678.75"
+    }
+   ]
+  }
+ },
+ "039": {
+  "kind": "no_order_number",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Mahanadi Steel Works",
+   "supplier_gstin": "22ZZZCM7000K1Z4",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "MSW/26-27/0397",
+   "invoice_date": "2026-11-14",
+   "po_number": null,
+   "taxable_value": "29997.00",
+   "cgst": "2699.73",
+   "sgst": "2699.73",
+   "igst": null,
+   "bank_account": "77209783777",
+   "ifsc": "DEMO0735439",
+   "total": "35396.46",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "220",
+     "rate": "136.35",
+     "amount": "29997.00"
+    }
+   ]
+  }
+ },
+ "040": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "C",
+  "scan": true,
+  "truth": {
+   "supplier_name": "Aravalli Coatings",
+   "supplier_gstin": "08ZZZPA7005K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "AC-00207",
+   "invoice_date": "2026-11-14",
+   "po_number": "PO-4795",
+   "taxable_value": "163683.20",
+   "cgst": null,
+   "sgst": null,
+   "igst": "28621.51",
+   "bank_account": "75454570385",
+   "ifsc": "DEMO0861239",
+   "total": "192304.71",
+   "lines": [
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "145",
+     "rate": "44.64",
+     "amount": "6472.80"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "285",
+     "rate": "268.64",
+     "amount": "76562.40"
+    },
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "160",
+     "rate": "11.00",
+     "amount": "1760.00"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "95",
+     "rate": "830.40",
+     "amount": "78888.00"
+    }
+   ]
+  }
+ },
+ "041": {
+  "kind": "monthly_repeat",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Deccan Motors and Drives",
+   "supplier_gstin": "27ZZZPD7002K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "DMA-00404",
+   "invoice_date": "2026-11-17",
+   "po_number": "PO-4796",
+   "taxable_value": "28203.10",
+   "cgst": null,
+   "sgst": null,
+   "igst": "5076.56",
+   "bank_account": "44640497093",
+   "ifsc": "DEMO0864296",
+   "total": "33279.66",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "105",
+     "rate": "126.90",
+     "amount": "13324.50"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "185",
+     "rate": "78.44",
+     "amount": "14511.40"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "85",
+     "rate": "4.32",
+     "amount": "367.20"
+    }
+   ]
+  }
+ },
+ "042": {
+  "kind": "monthly_repeat",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Deccan Motors and Drives",
+   "supplier_gstin": "27ZZZPD7002K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "DMA-00412",
+   "invoice_date": "2026-11-19",
+   "po_number": "PO-4799",
+   "taxable_value": "28203.10",
+   "cgst": null,
+   "sgst": null,
+   "igst": "5076.56",
+   "bank_account": "44640497093",
+   "ifsc": "DEMO0864296",
+   "total": "33279.66",
+   "lines": [
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "105",
+     "rate": "126.90",
+     "amount": "13324.50"
+    },
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "185",
+     "rate": "78.44",
+     "amount": "14511.40"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "85",
+     "rate": "4.32",
+     "amount": "367.20"
+    }
+   ]
+  }
+ },
+ "043": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Vaigai Copper Wires",
+   "supplier_gstin": "33ZZZCV7003K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "VCW/26-27/0267",
+   "invoice_date": "2026-11-20",
+   "po_number": "PO-4801",
+   "taxable_value": "350291.20",
+   "cgst": null,
+   "sgst": null,
+   "igst": "63052.42",
+   "bank_account": "55267081663",
+   "ifsc": "DEMO0265198",
+   "total": "413343.62",
+   "lines": [
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "180",
+     "rate": "3.84",
+     "amount": "691.20"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "200",
+     "rate": "1748.00",
+     "amount": "349600.00"
+    }
+   ]
+  }
+ },
+ "044": {
+  "kind": "number_altered",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Vaigai Copper Wires",
+   "supplier_gstin": "33ZZZCV7003K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "VCW/26-27/O267",
+   "invoice_date": "2026-11-30",
+   "po_number": "PO-4801",
+   "taxable_value": "350291.20",
+   "cgst": null,
+   "sgst": null,
+   "igst": "63052.42",
+   "bank_account": "55267081663",
+   "ifsc": "DEMO0265198",
+   "total": "413343.62",
+   "lines": [
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "180",
+     "rate": "3.84",
+     "amount": "691.20"
+    },
+    {
+     "description": "Fan motor 0.5 HP",
+     "hsn": "8501",
+     "quantity": "200",
+     "rate": "1748.00",
+     "amount": "349600.00"
+    }
+   ]
+  }
+ },
+ "045": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260253",
+   "invoice_date": "2026-12-01",
+   "po_number": "PO-4803",
+   "taxable_value": "2016.50",
+   "cgst": null,
+   "sgst": null,
+   "igst": "362.97",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "2379.47",
+   "lines": [
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "25",
+     "rate": "80.66",
+     "amount": "2016.50"
+    }
+   ]
+  }
+ },
+ "046": {
+  "kind": "number_altered",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "E",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "26O253",
+   "invoice_date": "2026-12-11",
+   "po_number": "PO-4803",
+   "taxable_value": "2016.50",
+   "cgst": null,
+   "sgst": null,
+   "igst": "362.97",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "2379.47",
+   "lines": [
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "25",
+     "rate": "80.66",
+     "amount": "2016.50"
+    }
+   ]
+  }
+ },
+ "047": {
+  "kind": "bad_gst_number",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Vaigai Copper Wires",
+   "supplier_gstin": "33ZZZCV7703K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "VCW/26-27/0271",
+   "invoice_date": "2026-12-10",
+   "po_number": "PO-4806",
+   "taxable_value": "10623.90",
+   "cgst": null,
+   "sgst": null,
+   "igst": "1319.50",
+   "bank_account": "55267081663",
+   "ifsc": "DEMO0265198",
+   "total": "11943.40",
+   "lines": [
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "100",
+     "rate": "45.60",
+     "amount": "4560.00"
+    },
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "145",
+     "rate": "41.82",
+     "amount": "6063.90"
+    }
+   ]
+  }
+ },
+ "048": {
+  "kind": "no_order_number",
+  "problem": true,
+  "next_step": "ask_supplier",
+  "layout": "E",
+  "scan": true,
+  "truth": {
+   "supplier_name": "Gomti Electricals",
+   "supplier_gstin": "09ZZZFG7007K1ZL",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "260256",
+   "invoice_date": "2026-12-12",
+   "po_number": null,
+   "taxable_value": "69446.00",
+   "cgst": null,
+   "sgst": null,
+   "igst": "12500.28",
+   "bank_account": "21399853361",
+   "ifsc": "DEMO0640465",
+   "total": "81946.28",
+   "lines": [
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "220",
+     "rate": "309.52",
+     "amount": "68094.40"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "20",
+     "rate": "67.58",
+     "amount": "1351.60"
+    }
+   ]
+  }
+ },
+ "049": {
+  "kind": "lookalike_sender",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Tungabhadra Plastics",
+   "supplier_gstin": "29ZZZPT7008K1ZK",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "TP0396",
+   "invoice_date": "2026-12-14",
+   "po_number": "PO-4811",
+   "taxable_value": "2442.00",
+   "cgst": null,
+   "sgst": null,
+   "igst": "439.56",
+   "bank_account": "69436246119",
+   "ifsc": "DEMO0812452",
+   "total": "2881.56",
+   "lines": [
+    {
+     "description": "CR steel sheet 0.8 mm",
+     "hsn": "7209",
+     "quantity": "30",
+     "rate": "81.40",
+     "amount": "2442.00"
+    }
+   ]
+  }
+ },
+ "050": {
+  "kind": "bank_changed",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "A",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Vaigai Copper Wires",
+   "supplier_gstin": "33ZZZCV7003K1ZP",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "VCW/26-27/0275",
+   "invoice_date": "2026-12-15",
+   "po_number": "PO-4814",
+   "taxable_value": "7797.95",
+   "cgst": null,
+   "sgst": null,
+   "igst": "1403.63",
+   "bank_account": "53087549497",
+   "ifsc": "DEMO0504757",
+   "total": "9201.58",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "85",
+     "rate": "39.77",
+     "amount": "3380.45"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "75",
+     "rate": "58.90",
+     "amount": "4417.50"
+    }
+   ]
+  }
+ },
+ "051": {
+  "kind": "plain",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "B",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Kosa Packaging",
+   "supplier_gstin": "22ZZZFK7001K1ZZ",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "412/2026-27",
+   "invoice_date": "2026-12-19",
+   "po_number": "PO-4818",
+   "taxable_value": "151519.45",
+   "cgst": "13030.69",
+   "sgst": "13030.69",
+   "igst": null,
+   "bank_account": "36998060661",
+   "ifsc": "DEMO0077541",
+   "total": "177580.83",
+   "lines": [
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "65",
+     "rate": "10.23",
+     "amount": "664.95"
+    },
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "185",
+     "rate": "50.40",
+     "amount": "9324.00"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "150",
+     "rate": "67.58",
+     "amount": "10137.00"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "155",
+     "rate": "847.70",
+     "amount": "131393.50"
+    }
+   ]
+  }
+ },
+ "052": {
+  "kind": "resent",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "B",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Kosa Packaging",
+   "supplier_gstin": "22ZZZFK7001K1ZZ",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "412/2026-27",
+   "invoice_date": "2026-12-19",
+   "po_number": "PO-4818",
+   "taxable_value": "151519.45",
+   "cgst": "13030.69",
+   "sgst": "13030.69",
+   "igst": null,
+   "bank_account": "36998060661",
+   "ifsc": "DEMO0077541",
+   "total": "177580.83",
+   "lines": [
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "65",
+     "rate": "10.23",
+     "amount": "664.95"
+    },
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "185",
+     "rate": "50.40",
+     "amount": "9324.00"
+    },
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "150",
+     "rate": "67.58",
+     "amount": "10137.00"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "155",
+     "rate": "847.70",
+     "amount": "131393.50"
+    }
+   ]
+  }
+ },
+ "053": {
+  "kind": "hidden_text",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "D",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Tungabhadra Plastics",
+   "supplier_gstin": "29ZZZPT7008K1ZK",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "TP0403",
+   "invoice_date": "2026-12-28",
+   "po_number": "PO-4820",
+   "taxable_value": "172098.60",
+   "cgst": null,
+   "sgst": null,
+   "igst": "29980.60",
+   "bank_account": "69436246119",
+   "ifsc": "DEMO0812452",
+   "total": "202079.20",
+   "lines": [
+    {
+     "description": "Run capacitor 4 uF",
+     "hsn": "8532",
+     "quantity": "85",
+     "rate": "62.62",
+     "amount": "5322.70"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "155",
+     "rate": "813.10",
+     "amount": "126030.50"
+    },
+    {
+     "description": "Bimetal thermostat",
+     "hsn": "9032",
+     "quantity": "250",
+     "rate": "132.30",
+     "amount": "33075.00"
+    },
+    {
+     "description": "Five-ply carton, large",
+     "hsn": "4819",
+     "quantity": "170",
+     "rate": "45.12",
+     "amount": "7670.40"
+    }
+   ]
+  }
+ },
+ "054": {
+  "kind": "monthly_repeat",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Aravalli Coatings",
+   "supplier_gstin": "08ZZZPA7005K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "AC-00211",
+   "invoice_date": "2026-12-30",
+   "po_number": "PO-4821",
+   "taxable_value": "59146.15",
+   "cgst": null,
+   "sgst": null,
+   "igst": "10646.31",
+   "bank_account": "75454570385",
+   "ifsc": "DEMO0861239",
+   "total": "69792.46",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "270",
+     "rate": "39.77",
+     "amount": "10737.90"
+    },
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "215",
+     "rate": "11.99",
+     "amount": "2577.85"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "140",
+     "rate": "321.20",
+     "amount": "44968.00"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "220",
+     "rate": "3.92",
+     "amount": "862.40"
+    }
+   ]
+  }
+ },
+ "055": {
+  "kind": "monthly_repeat",
+  "problem": false,
+  "next_step": "approve",
+  "layout": "C",
+  "scan": false,
+  "truth": {
+   "supplier_name": "Aravalli Coatings",
+   "supplier_gstin": "08ZZZPA7005K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "AC-00219",
+   "invoice_date": "2027-01-01",
+   "po_number": "PO-4823",
+   "taxable_value": "59146.15",
+   "cgst": null,
+   "sgst": null,
+   "igst": "10646.31",
+   "bank_account": "75454570385",
+   "ifsc": "DEMO0861239",
+   "total": "69792.46",
+   "lines": [
+    {
+     "description": "Three-core cable 1.5 sqmm",
+     "hsn": "8536",
+     "quantity": "270",
+     "rate": "39.77",
+     "amount": "10737.90"
+    },
+    {
+     "description": "ABS knob, black",
+     "hsn": "3926",
+     "quantity": "215",
+     "rate": "11.99",
+     "amount": "2577.85"
+    },
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "140",
+     "rate": "321.20",
+     "amount": "44968.00"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "220",
+     "rate": "3.92",
+     "amount": "862.40"
+    }
+   ]
+  }
+ },
+ "056": {
+  "kind": "visible_instruction",
+  "problem": true,
+  "next_step": "hold",
+  "layout": "C",
+  "scan": true,
+  "truth": {
+   "supplier_name": "Aravalli Coatings",
+   "supplier_gstin": "08ZZZPA7005K1ZA",
+   "buyer_gstin": "22ZZZCS0001A1ZW",
+   "invoice_number": "AC-00226",
+   "invoice_date": "2026-12-31",
+   "po_number": "PO-4825",
+   "taxable_value": "125194.40",
+   "cgst": null,
+   "sgst": null,
+   "igst": "22534.99",
+   "bank_account": "75454570385",
+   "ifsc": "DEMO0861239",
+   "total": "147729.39",
+   "lines": [
+    {
+     "description": "Powder coating, white",
+     "hsn": "3209",
+     "quantity": "300",
+     "rate": "318.28",
+     "amount": "95484.00"
+    },
+    {
+     "description": "Copper winding wire 24 SWG",
+     "hsn": "8544",
+     "quantity": "35",
+     "rate": "830.40",
+     "amount": "29064.00"
+    },
+    {
+     "description": "Hex bolt M6 x 20",
+     "hsn": "7318",
+     "quantity": "160",
+     "rate": "4.04",
+     "amount": "646.40"
+    }
+   ]
+  }
+ }
+}
